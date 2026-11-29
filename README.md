@@ -1,11 +1,11 @@
 By Marcos Pires Kassab
 
 # Introduction
-This template is intended to be used for PhD thesis, Master's dissertation, qualification exams or monographies in general, closely following what is preconized in the 2024 version of the oficial USP ["Guidelines for thesis and dissertations"](https://doi.org/10.11606/9786598386221). Of course, most of the recomendations are paraphrased from ABNT norms.
+This template is intended to be used for PhD thesis, Master's dissertation, qualification exams or monographies in general, closely following what is preconized in the 2024 version of the oficial USP ["Guidelines for thesis and dissertations"](https://doi.org/10.11606/9786598386221). Of course, recomendations are usually based on ABNT norms.
 
-Users are free to modify this template to match personal needs or to comply with the always changing specific rules from the Polytechnic School (see [here](https://www.poli.usp.br/en/ensino/posgraduacao/atendimento-pos-graduacao/procedimentos-para-a-edicao-revisada-de-teses-e-dissertacoes/) vs [here](https://www.poli.usp.br/en/bibliotecas/servicos/publicacoes-online)).
+Users are free to modify this template to match personal needs or to comply with the always changing specific rules (either from the Polytechnic School (see [here](https://www.poli.usp.br/en/ensino/posgraduacao/atendimento-pos-graduacao/procedimentos-para-a-edicao-revisada-de-teses-e-dissertacoes/) vs [here](https://www.poli.usp.br/en/bibliotecas/servicos/publicacoes-online)), or from anywhere else.
 
-This template uses a custom class called *lmc.cls*, which is derived from standard *Book* class. Extra options to make the writing process smoother, see [Class Options](#class-options).
+This template uses a custom class called *lmc.cls*, which is derived from standard *Book* class. Extra options to make the writing process smoother, see [Class Options](#class-options). LMC is a tribute to the 'Laboratório de Mecânica Computacional'.
 
 The class provides several utility commands, that are displayed at the provided template. Some key design decisions revolve around the compatibility/usability with the `Subfile` package (including correct hyperreferences), so that the authors do not need to always recompile a massive main file.
 
@@ -74,3 +74,6 @@ Personally, I have tried them but had issues with bad interactions of the classe
 
 Another option is the [IME_USP template](https://gitlab.com/ccsl-usp/modelo-latex), but I have never tried this one.
 
+# License
+
+This template is distributed under MIT license, see `LICENSE.txt` 
