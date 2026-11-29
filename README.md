@@ -7,7 +7,13 @@ Users are free to modify this template to match personal needs or to comply with
 
 This template uses a custom class called *lmc.cls*, which is derived from standard *Book* class. Extra options to make the writing process smoother, see [Class Options](#class-options).
 
-The class provides several utility commands, that are displayed at the provided template. Some key design decisions revolve around the compatibility/usability with the `Subfile` package (including correct hyperreferences), so that the authors do not need to always recompile the big main file.
+The class provides several utility commands, that are displayed at the provided template. Some key design decisions revolve around the compatibility/usability with the `Subfile` package (including correct hyperreferences), so that the authors do not need to always recompile a massive main file.
+
+# Getting access to the files
+
+This is a template repository. Therefore, Github enables the button `Use this template`, which creates a repository of your own in your Github account, with a clean git history. In this case, it is superior to simply doing `git clone`, which does not unlink the git history (unless you do it manually afterwards).
+
+You can also `Code` &rarr; `Download zip` to have your own offline copy of this template.
 
 # Compilation
 First, make sure to have a Latex engine in your computer. For Windows, I have used successfully [MiKTeX](https://miktex.org/). 
